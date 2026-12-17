@@ -36,8 +36,8 @@
       "allowedVersions": "<6"
     },
     {
-      "description": "Neo4j is stateful and a rollback cannot undo a store upgrade: prod is never automerged, dev is the canary",
-      "matchPackageNames": ["neo4j"],
+      "description": "Databases are stateful and a rollback cannot undo a store upgrade: prod is never automerged (dev, where there is one, is the canary)",
+      "matchPackageNames": ["neo4j", "mariadb"],
       "matchFileNames": ["**/*prod.yml", "**/*prod.yaml"],
       "automerge": false
     }
