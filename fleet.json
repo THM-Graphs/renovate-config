@@ -36,6 +36,11 @@
       "allowedVersions": "<6"
     },
     {
+      "description": "MariaDB stays on LTS lines (every x.3 since 12.3); the quarterly rolling releases are supported only until the next one",
+      "matchPackageNames": ["mariadb"],
+      "allowedVersions": "/^\\d+\\.3\\./"
+    },
+    {
       "description": "Databases are stateful and a rollback cannot undo a store upgrade: prod is never automerged (dev, where there is one, is the canary)",
       "matchPackageNames": ["neo4j", "mariadb"],
       "matchFileNames": ["**/*prod.yml", "**/*prod.yaml"],
